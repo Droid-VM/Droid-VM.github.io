@@ -58,3 +58,14 @@ Enable **Auto-start on boot** in the "Boot" tab of [Create/Edit VM](/en/guide/vm
 ## Deleting a Virtual Machine
 
 In the stopped state, the virtual machine can be deleted from the detail page. Deleting a virtual machine does **not** automatically delete its disk image files; disks must be deleted separately under [Disk Management](/en/guide/disk).
+
+## Backing Up and Restoring Configuration
+
+In the app **Settings** page you can export all **VM, network, and disk configurations** to a single JSON file, making it easy to back up or migrate to another device:
+
+- **Export config to file**: Bundle the current VM, network, and disk configs into a single JSON file.
+- **Import config from file**: Restore those configurations from a backup JSON.
+
+::: warning Import overwrites existing configuration
+Importing **overwrites** your current VM, disk, and network configurations with the data from the backup file; a confirmation is shown beforehand. Only configuration metadata is backed up — the **disk image files themselves are not included**.
+:::

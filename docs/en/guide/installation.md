@@ -12,7 +12,7 @@ If you prefer to compile it yourself, you need the following environment.
 
 ### Prerequisites
 
-- [Android Studio](https://developer.android.com/studio), SDK 36/37
+- [Android Studio](https://developer.android.com/studio), SDK 37
 - NDK, CMake 3.22.1+
 - JDK 11 or higher
 

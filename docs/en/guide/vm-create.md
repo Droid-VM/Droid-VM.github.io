@@ -29,6 +29,7 @@ The configuration interface is divided into 5 swipeable tabs: **Basics / Boot / 
 | **Protected Mode** | Gunyah protection level | Normal / Protected / **No firmware protection (default)** |
 | **Backend** | Virtual Machine backend (VMM) | **CrosVM (default)** / QEMU |
 | **Virtualization** | Hypervisor selection | **Auto (default)** / Software emulation / Linux KVM / Qualcomm Gunyah / MediaTek GenieZone |
+| **Debug trace** | Trace the VMM process with strace; trace logs are written to the cache directory to help diagnose boot / runtime issues | Off |
 | **Extra options** | Additional command-line arguments passed through to the VMM (one per line) | — |
 
 ::: warning Backend and Virtualization Compatibility
