@@ -1,6 +1,12 @@
 # Introduction
 
-**DroidVM** is a virtual machine manager that runs on Android devices, powered by the **Qualcomm Gunyah Hypervisor**. It lets you create and manage lightweight virtual machines directly on your phone and enjoy near-native performance.
+**DroidVM** is a virtual machine manager that runs on Android devices, with support for multiple hypervisors. It lets you create and manage lightweight virtual machines directly on your phone and enjoy near-native performance.
+
+Supported hypervisors:
+
+- **Qualcomm Gunyah** (`/dev/gunyah`)
+- **MediaTek GenieZone** (`/dev/gzvm`)
+- **Linux KVM** (`/dev/kvm`)
 
 ![DroidVM main interface](/screenshots/main.png)
 
@@ -30,10 +36,25 @@ With DroidVM, you can do the following on your phone:
 | **Shared Directory** | VirtFS (9p / virtiofs) |
 | **Windows Support** | With modified VirtIO drivers |
 | **Linux Agent** | Offline modification of VM passwords and more |
+| **VM Packages** | Export / import `.vmpkg` to migrate a VM together with its disks |
+
+## Interface Layout
+
+The app has five bottom tabs:
+
+| Tab | Contents |
+| --- | --- |
+| **Home** | Daemon status, VM / disk / network overview, VM import, help and feedback, new-version notice, kernel and SoC info |
+| **VMs** | VM list; long-press to [edit / export as package / delete](/en/guide/vm-manage) |
+| **Disks** | [Disk image management](/en/guide/disk) |
+| **Networks** | [Virtual bridge network management](/en/guide/network) |
+| **Settings** | [App settings](/en/guide/settings), backup & restore, about and updates |
+
+The **daemon card** on the Home tab is tappable: a popup menu lets you start / stop / restart the daemon, and the card colour reflects its running state.
 
 ## How It Works
 
-DroidVM leverages the **Gunyah Hypervisor** (or KVM / GenieZone) built into the Qualcomm SoC to provide hardware virtualization. The app uses Root access to start a background daemon, which invokes crosvm / QEMU to create and run virtual machines; the front-end app handles configuration management, display, and interaction.
+DroidVM leverages whichever hypervisor is available on the device (Qualcomm **Gunyah**, MediaTek **GenieZone**, or **Linux KVM**) to provide hardware virtualization. The app uses Root access to start a background daemon (process name `droidvmd`), which invokes crosvm / QEMU to create and run virtual machines; the front-end app handles configuration management, display, and interaction.
 
 ```
 ┌────────────────────────────────────────────┐

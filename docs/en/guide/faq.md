@@ -4,7 +4,9 @@
 
 ### Can my phone run DroidVM?
 
-Three conditions must be met: **Android 13+**, **rooted**, and a **Qualcomm Snapdragon 8 Gen 3 (SM8650) or newer chip with Gunyah enabled** (or one that has `/dev/kvm` or `/dev/gzvm`). See [Requirements](/en/guide/requirements) for details.
+Three conditions must be met: **Android 13+**, **rooted**, and an **ARM64 device with hardware virtualization enabled**.
+
+All three chip platforms are supported: Qualcomm (Snapdragon 8 Gen 3 or newer, Gunyah), MediaTek (Dimensity 9000 or newer, GenieZone), and other ARM64 devices (EL2 + KVM). The most direct check is whether one of `/dev/gunyah`, `/dev/gzvm`, or `/dev/kvm` exists. See [Requirements](/en/guide/requirements) for details.
 
 ### It says no virtualization device / `/dev/gunyah` is not detected
 
@@ -160,6 +162,16 @@ A running network cannot be edited; first stop the VMs using that network.
 ### How do I use shared folders?
 
 Add a shared directory and set a tag in the [VM Storage tab](/en/guide/vm-create#tab-4-storage), then mount it inside the VM with `mount -t virtiofs <tag> /mnt/share` (or 9p).
+
+### How do I move a VM to another phone?
+
+Long-press the VM and choose **Export as package**, copy the resulting `.vmpkg` to the new device, and tap **Import VM** on the Home tab. The package contains the disks, so the file is fairly large. See [Export & Import VM Packages](/en/guide/vmpkg).
+
+If you only want to back up settings and don't need the disks, use [Export config in Settings](/en/guide/settings#backup-restore) — a much smaller file.
+
+### Disk conversion is too slow
+
+Set **CPU affinity** to "big cores only" in [App Settings](/en/guide/settings#virtual-machines). Conversely, restrict it to little cores if the phone gets too hot or laggy.
 
 ### Where do I report bugs?
 

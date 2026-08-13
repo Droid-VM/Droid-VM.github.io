@@ -33,6 +33,7 @@ const zhSidebar = [
     items: [
       { text: '创建与编辑虚拟机', link: '/guide/vm-create' },
       { text: '管理与控制虚拟机', link: '/guide/vm-manage' },
+      { text: '导出与导入虚拟机包', link: '/guide/vmpkg' },
       { text: '图形显示', link: '/guide/display' },
       { text: '终端控制台', link: '/guide/console' },
     ],
@@ -51,6 +52,7 @@ const zhSidebar = [
     items: [
       { text: 'Linux Agent 操作', link: '/guide/agent' },
       { text: '大页内存（HugePage）', link: '/guide/hugepage' },
+      { text: '应用设置', link: '/guide/settings' },
       { text: '运行日志', link: '/guide/logs' },
     ],
   },
@@ -94,6 +96,7 @@ const enSidebar = [
     items: [
       { text: 'Create & Edit a VM', link: '/en/guide/vm-create' },
       { text: 'Manage & Control VMs', link: '/en/guide/vm-manage' },
+      { text: 'Export & Import VM Packages', link: '/en/guide/vmpkg' },
       { text: 'Graphical Display', link: '/en/guide/display' },
       { text: 'Terminal Console', link: '/en/guide/console' },
     ],
@@ -112,6 +115,7 @@ const enSidebar = [
     items: [
       { text: 'Linux Agent Operations', link: '/en/guide/agent' },
       { text: 'Huge Pages', link: '/en/guide/hugepage' },
+      { text: 'App Settings', link: '/en/guide/settings' },
       { text: 'Runtime Logs', link: '/en/guide/logs' },
     ],
   },
@@ -157,7 +161,7 @@ export default defineConfig({
     root: {
       label: '简体中文',
       lang: 'zh-CN',
-      description: '基于高通 Gunyah Hypervisor 的 Android 虚拟机管理器 · 使用文档',
+      description: '支持高通 Gunyah、联发科 GenieZone 与 Linux KVM 的 Android 虚拟机管理器 · 使用文档',
       themeConfig: {
         nav: zhNav,
         sidebar: { '/guide/': zhSidebar },
@@ -179,7 +183,7 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US',
       link: '/en/',
-      description: 'A virtual machine manager for Android, powered by the Qualcomm Gunyah Hypervisor · Documentation',
+      description: 'An Android virtual machine manager supporting Qualcomm Gunyah, MediaTek GenieZone, and Linux KVM · Documentation',
       themeConfig: {
         nav: enNav,
         sidebar: { '/en/guide/': enSidebar },

@@ -25,7 +25,8 @@ DroidVM-Docs/
 │   │   └── config.mts          # 站点配置（导航、侧边栏、搜索等）
 │   ├── public/
 │   │   └── screenshots/        # 图片资源（截图占位图，需替换为真实截图）
-│   ├── index.md                # 首页
+│   ├── index.md                # 首页（简体中文）
+│   ├── en/                     # 英文文档（结构与 guide/ 一一对应）
 │   └── guide/                  # 文档正文
 │       ├── introduction.md     # 项目简介
 │       ├── requirements.md     # 环境要求
@@ -34,12 +35,14 @@ DroidVM-Docs/
 │       ├── quick-start.md      # 快速上手
 │       ├── vm-create.md        # 创建与编辑虚拟机
 │       ├── vm-manage.md        # 管理与控制虚拟机
+│       ├── vmpkg.md            # 导出与导入虚拟机包
 │       ├── display.md          # 图形显示
 │       ├── console.md          # 终端控制台
 │       ├── disk.md             # 磁盘管理
 │       ├── network.md          # 网络管理
 │       ├── agent.md            # Linux Agent 操作
 │       ├── hugepage.md         # 大页内存
+│       ├── settings.md         # 应用设置
 │       ├── logs.md             # 运行日志
 │       └── faq.md              # 常见问题
 └── package.json

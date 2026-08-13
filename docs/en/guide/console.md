@@ -13,6 +13,12 @@ Useful for: command-line-only systems, troubleshooting boot issues, viewing kern
 - **While running**: Tap **Console** on the VM detail page for real-time interaction (internally runs `droidvm console --raw`)
 - **While stopped**: Tap **Logs** to view the historical output of the previous run
 
+::: tip Opening It Automatically After Start
+Turn on **Open console on start** in [App Settings](/en/guide/settings#virtual-machines) and the console opens automatically every time you start a VM. If that VM has native display or VNC configured, the graphical display opens instead of the serial console.
+
+Settings also has **Clear logs before start**, which wipes that VM's old logs before each start so the output is cleaner when troubleshooting.
+:::
+
 ## Bottom Extra Keys
 
 The bottom of the terminal provides a row of common keys for easy input on a touchscreen:

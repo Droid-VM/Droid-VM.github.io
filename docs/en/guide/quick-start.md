@@ -10,6 +10,10 @@ Launching a Virtual Machine usually involves three steps:
 2. **Create the Virtual Machine** — configure CPU, memory, boot, disk, display, and so on
 3. **Start and connect a display** — access it via VNC / Native Display / console
 
+::: tip Already Have a VM Package?
+If someone gave you a `.vmpkg` file, you can skip the setup: tap **Import VM** on the **Home** tab, pick the file, and it's ready to start. See [Export & Import VM Packages](/en/guide/vmpkg).
+:::
+
 ## Step 1: Prepare a Disk Image
 
 On the main interface, switch to the **Disk** tab, click **Add Disk**, and choose one of the following ways to obtain an image:

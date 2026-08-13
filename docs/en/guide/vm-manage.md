@@ -32,7 +32,7 @@ Control buttons are automatically enabled / disabled based on the current state.
 | --- | --- | --- |
 | **Start** | Start the virtual machine | Stopped |
 | **Stop** | Stop the virtual machine | Running / Suspended |
-| **Restart** | Stop, then start again after about 1.5 seconds (requires confirmation) | Running |
+| **Restart** | Reboot the virtual machine (requires confirmation) | Running |
 | **Suspend** | Pause the virtual machine (preserves memory state) | Running |
 | **Resume** | Resume from the suspended state | Suspended |
 | **Console** | Enter the serial [Terminal Console](/en/guide/console) | Running |
@@ -59,13 +59,21 @@ Enable **Auto-start on boot** in the "Boot" tab of [Create/Edit VM](/en/guide/vm
 
 In the stopped state, the virtual machine can be deleted from the detail page. Deleting a virtual machine does **not** automatically delete its disk image files; disks must be deleted separately under [Disk Management](/en/guide/disk).
 
-## Backing Up and Restoring Configuration
+## Shortcuts in the List
 
-In the app **Settings** page you can export all **VM, network, and disk configurations** to a single JSON file, making it easy to back up or migrate to another device:
+Long-press a VM in the **VMs** tab to open a menu:
 
-- **Export config to file**: Bundle the current VM, network, and disk configs into a single JSON file.
-- **Import config from file**: Restore those configurations from a backup JSON.
+| Menu item | Description |
+| --- | --- |
+| **Edit** | Open the configuration screen |
+| **Export as package** | Pack it into a `.vmpkg`; see [Export & Import VM Packages](/en/guide/vmpkg) |
+| **Delete** | Delete the virtual machine |
 
-::: warning Import overwrites existing configuration
-Importing **overwrites** your current VM, disk, and network configurations with the data from the backup file; a confirmation is shown beforehand. Only configuration metadata is backed up — the **disk image files themselves are not included**.
-:::
+## Backup and Migration
+
+Two options, pick what you need:
+
+| Method | Contents | Best for |
+| --- | --- | --- |
+| [**Export config**](/en/guide/settings#backup-restore) (Settings) | All VM, network, and disk configuration, as JSON | Backing up settings only; tiny file |
+| [**Export as package**](/en/guide/vmpkg) (long-press a VM) | One VM's config + disk images | Switching devices or sharing; ready to run |

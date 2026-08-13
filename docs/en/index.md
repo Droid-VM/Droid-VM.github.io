@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "DroidVM"
   text: "Virtual Machine Manager on Android"
-  tagline: Powered by the Qualcomm Gunyah Hypervisor, create and manage lightweight virtual machines directly on your phone and enjoy near-native performance
+  tagline: With support for Qualcomm Gunyah, MediaTek GenieZone, and Linux KVM, create and manage lightweight virtual machines directly on your phone and enjoy near-native performance
   image:
     src: /screenshots/logo.png
     alt: DroidVM
@@ -38,8 +38,11 @@ features:
   - icon: ⌨️
     title: Full Terminal
     details: A complete ANSI/xterm serial console experience based on the Termux terminal library.
+  - icon: 📦
+    title: VM Packaging & Migration
+    details: Export a VM together with its disks, boot files, and network config into a single .vmpkg file, then share it and import it on another device.
 ---
 
 ::: tip Tip
-DroidVM requires **Root access** and a supported Qualcomm Snapdragon chip (with virtualization enabled). For the full environment requirements, see [Requirements](/en/guide/requirements).
+DroidVM requires **Root access** and a device with hardware virtualization enabled (`/dev/gunyah`, `/dev/gzvm`, or `/dev/kvm` present). For the full environment requirements, see [Requirements](/en/guide/requirements).
 :::

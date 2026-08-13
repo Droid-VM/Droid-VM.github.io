@@ -62,6 +62,12 @@ You can perform the following operations on a disk entry (backed by `qemu-img`; 
 
 > 📷 *Screenshot placeholder: disk operation menu*
 
+::: tip Making Disk Operations Faster
+Converting and cloning are CPU-heavy. Setting **CPU affinity** to "big cores only" in [App Settings](/en/guide/settings#virtual-machines) speeds them up; restrict them to little cores if you'd rather keep the phone cool.
+
+The **Keep compression when optimizing** setting also decides whether "Optimize" preserves existing compression or rewrites the image uncompressed.
+:::
+
 ---
 
 ## Downloading Images

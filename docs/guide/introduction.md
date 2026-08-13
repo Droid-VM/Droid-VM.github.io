@@ -1,6 +1,12 @@
 # 项目简介
 
-**DroidVM** 是一款运行在 Android 设备上的虚拟机管理器，由 **高通 Gunyah Hypervisor** 驱动。它让你能够在手机上直接创建和管理轻量级虚拟机，享受接近原生的性能。
+**DroidVM** 是一款运行在 Android 设备上的虚拟机管理器，支持多种 Hypervisor。它让你能够在手机上直接创建和管理轻量级虚拟机，享受接近原生的性能。
+
+支持的虚拟化方案：
+
+- **高通 Gunyah**（`/dev/gunyah`）
+- **联发科 GenieZone**（`/dev/gzvm`）
+- **Linux KVM**（`/dev/kvm`）
 
 ![DroidVM 主界面](/screenshots/main.png)
 
@@ -30,10 +36,25 @@
 | **共享目录** | VirtFS（9p / virtiofs） |
 | **Windows 支持** | 配合修改版 VirtIO 驱动 |
 | **Linux Agent** | 离线修改虚拟机密码等 |
+| **虚拟机包** | 导出 / 导入 `.vmpkg`，连磁盘一起迁移到其它设备 |
+
+## 界面结构
+
+App 底部有 5 个标签页：
+
+| 标签 | 内容 |
+| --- | --- |
+| **首页** | 守护进程状态、虚拟机 / 磁盘 / 网络概览、导入虚拟机、帮助与反馈、新版本提示、内核与 SoC 信息 |
+| **虚拟机** | 虚拟机列表，长按可 [编辑 / 导出为包 / 删除](/guide/vm-manage) |
+| **磁盘** | [磁盘镜像管理](/guide/disk) |
+| **网络** | [虚拟桥接网络管理](/guide/network) |
+| **设置** | [应用设置](/guide/settings)、备份还原、关于与更新 |
+
+首页的 **守护进程卡片** 可点击，弹出菜单用于启动 / 停止 / 重启守护进程，卡片颜色反映运行状态。
 
 ## 工作原理简述
 
-DroidVM 利用高通 SoC 内置的 **Gunyah Hypervisor**（或 KVM / GenieZone）提供硬件虚拟化能力。App 通过 Root 权限启动一个后台守护进程（daemon），由它调用 crosvm / QEMU 来创建并运行虚拟机；前端 App 负责配置管理、显示与交互。
+DroidVM 利用设备上可用的 hypervisor（高通 **Gunyah**、联发科 **GenieZone** 或 **Linux KVM**）提供硬件虚拟化能力。App 通过 Root 权限启动一个后台守护进程（daemon，进程名 `droidvmd`），由它调用 crosvm / QEMU 来创建并运行虚拟机；前端 App 负责配置管理、显示与交互。
 
 ```
 ┌────────────────────────────────────────────┐
