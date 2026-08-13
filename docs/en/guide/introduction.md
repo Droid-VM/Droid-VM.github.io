@@ -50,6 +50,10 @@ The app has five bottom tabs:
 | **Networks** | [Virtual bridge network management](/en/guide/network) |
 | **Settings** | [App settings](/en/guide/settings), backup & restore, about and updates |
 
+![Home tab](/screenshots/home.png)
+
+> 📷 *Screenshot placeholder: Home tab (daemon status card + overview cards)*
+
 The **daemon card** on the Home tab is tappable: a popup menu lets you start / stop / restart the daemon, and the card colour reflects its running state.
 
 ## How It Works

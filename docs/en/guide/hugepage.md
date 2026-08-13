@@ -24,6 +24,10 @@ You need the `gh-hugepage-reserve` Magisk module installed first. If it isn't, a
 
 ## Acquiring Huge Pages
 
+![Acquiring huge pages](/screenshots/hugepage-acquire.png)
+
+> 📷 *Screenshot placeholder: Acquire v1/v2/v3 buttons and the pool usage bar*
+
 Right after you set a pool size, the memory usually isn't actually gathered yet (the screen shows "waiting for acquire"). **Acquire** tells the module to assemble physical memory into contiguous huge pages. There are three modes — tap one to run it, tap again while running to stop:
 
 | Mode | How It Works | Characteristics |

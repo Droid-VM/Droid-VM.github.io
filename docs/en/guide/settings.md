@@ -2,6 +2,10 @@
 
 The **Settings** tab in the bottom navigation is where you adjust app behaviour, back up configuration, and check for updates.
 
+![App settings](/screenshots/settings.png)
+
+> 📷 *Screenshot placeholder: The Settings tab as a whole (General / Backup & Restore / VMs / About / Updates)*
+
 ## General
 
 | Item | Description |

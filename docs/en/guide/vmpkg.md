@@ -9,6 +9,10 @@ A VM package **includes the disk images**: much larger, but ready to run as soon
 
 ## Exporting
 
+![Export a VM package](/screenshots/vmpkg-export.png)
+
+> 📷 *Screenshot placeholder: Export VM screen (disk selection + compression method)*
+
 1. On the **VMs** tab, long-press the target VM and choose **Export as package**
 2. Tick the disks to include (all selected by default, except CD-ROMs)
 3. Pick a **compression method**
@@ -31,6 +35,10 @@ A running VM cannot be exported; you'll see "the VM must be stopped before expor
 The screen shows how many disks are selected and their total size, with progress and a percentage while packing.
 
 ## Importing
+
+![Import a VM package](/screenshots/vmpkg-import.png)
+
+> 📷 *Screenshot placeholder: Import VM package screen (package info + network import mode)*
 
 1. On the **Home** tab, tap **Import VM** (or open the import screen from the VM list)
 2. Pick a `.vmpkg` file

@@ -63,6 +63,10 @@ In the stopped state, the virtual machine can be deleted from the detail page. D
 
 Long-press a VM in the **VMs** tab to open a menu:
 
+![VM list long-press menu](/screenshots/vm-list-menu.png)
+
+> 📷 *Screenshot placeholder: The long-press menu on the VM list (Edit / Export as package / Delete)*
+
 | Menu item | Description |
 | --- | --- |
 | **Edit** | Open the configuration screen |
